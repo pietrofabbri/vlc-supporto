@@ -2,12 +2,14 @@
 
 [← Sicurezza web](README.md) · [← vlc-supporto](../../README.md)
 
-Aggiornato al 2026-11-23. Spunta e sposta in fondo ciò che è fatto.
+Aggiornato al 2026-11-30. Spunta e sposta in fondo ciò che è fatto.
 
 ## Subito
 
 - [ ] **rilegaretesi.it attuale**: aggiornare WordPress e plugin, togliere quelli inutili, MFA sugli admin, backup provato → [applicazione](03-applicazione-progetti-vlc.md#rilegaretesiit-attuale-finché-resta-online)
 - [ ] **WordPress 7.1.5 (18/11/2026)** su rilegaretesi.it e voltalacarta.it: corregge un'escalation di privilegi senza autenticazione; la 7.1.4 correggeva una falla già sfruttata → [osservatorio](monitoraggio/osservatorio-componenti.md)
+- [ ] **Elementor Pro (CVE-2026-32475, sfruttata attivamente)**: verificare se è installato su rilegaretesi.it o voltalacarta.it; se sì, aggiornare almeno a 4.2.2 e controllare `wp-content/uploads/elementor/forms/` per file `.php` → [osservatorio](monitoraggio/osservatorio-componenti.md)
+- [ ] **PHP dell'hosting**: rilevare la versione e portarla all'ultima release del ramo (19/11/2026: 8.5.13, 8.4.28, 8.3.37, 8.2.36); il 21/10 sono state corrette due RCE critiche senza autenticazione; 8.2 a fine supporto il 31/12/2026 → [osservatorio](monitoraggio/osservatorio-componenti.md)
 - [ ] **Cookie sul sito WooCommerce attuale**: banner di consenso o rimozione di Google Analytics e Meta Pixel → priorità 1 di [ecommerce-normativa](../../ecommerce-normativa/README.md)
 - [ ] **voltalacarta.it**: togliere le pagine di prova pubbliche e i duplicati
 - [ ] **Account critici** (GitHub, Google, registrar, hosting, Stripe/PayPal): MFA o passkey, codici di recupero nel password manager
